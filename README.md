@@ -1,3 +1,3 @@
-# Calm Journal
+# Daijo Life
 
-The privacy policy and support pages for the Calm Journal iPhone app.
+The privacy policy and support pages for the Daijo Life iPhone app.
